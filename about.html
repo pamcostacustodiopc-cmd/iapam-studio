@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About · IAPAM Studio</title><meta name="description" content="IAPAM Studio — private, locally hosted content-research application (IAPAM Nexus) using the YouTube Data API v3.">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><i>P</i>IAPAM Studio <small>· Nexus</small></a><nav><a href="index.html">Home</a><a href="about.html" class=on>About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="contact.html">Contact</a></nav></div></header>
+<main class="wrap"><div class="doc"><div class="kick">About</div><h1>About IAPAM Studio</h1>
+<p>IAPAM Studio is a personal software project by <strong>Pamela Costa Custodio</strong>, an individual developer based in Australia.
+It is a desktop-style application that runs a small web server bound to <code>127.0.0.1</code> on the owner's own computer and opens in the local browser.
+It is not hosted online, has no user accounts and is currently used only by its owner.</p>
+<h2>What it is for</h2><p>The owner produces YouTube content and uses IAPAM Studio to organise production work and to research content topics
+for possible new channels in other countries and languages. The research module, <strong>IAPAM Nexus</strong>, looks at public YouTube data
+for subjects and markets the owner selects, and presents it as evidence: what was searched, what came back, and when.</p>
+<h2>How it works</h2><ol>
+<li>The owner selects subjects, markets (country + language), period and video-duration profile.</li>
+<li>Nexus prepares the search queries (optionally with suggestions from Claude based only on the owner's own text) and shows the estimated quota cost.</li>
+<li>Only after the owner confirms, it calls the YouTube Data API v3 (<code>search.list</code>, <code>videos.list</code>, <code>channels.list</code>) with the owner's API key.</li>
+<li>Results are stored in a local SQLite database, reused for up to 24 hours to save quota, and deleted or refreshed within 30 days.</li>
+<li>The owner reviews evidence reports, applies manual filters, or deletes all collected data at any time.</li></ol>
+<h2>Principles</h2><ul>
+<li>Official YouTube Data API only — no scraping, no page reading, no download tools.</li>
+<li>No OAuth, no access to private or account data.</li>
+<li>No derived metrics, scores or rankings unless Google approves them in writing.</li>
+<li>YouTube API data is never sent to AI services or any other third party.</li>
+<li>Clear attribution: data displayed from YouTube is labelled with its source and links back to YouTube.</li></ul>
+<h2>Technical facts</h2><table><tr><th>Item</th><th>Value</th></tr>
+<tr><td>Google Cloud project</td><td>iapam-studio (project number 427980409693)</td></tr>
+<tr><td>API</td><td>YouTube Data API v3, API key only (no OAuth)</td></tr>
+<tr><td>Hosting</td><td>Local computer only; server bound to 127.0.0.1</td></tr>
+<tr><td>Storage</td><td>Local SQLite database and JSON files</td></tr>
+<tr><td>Users</td><td>One (the owner)</td></tr></table></div></main>
+<footer class="bot"><div class="wrap"><span>© 2026 Pamela Costa Custodio · IAPAM Studio is a private, locally hosted application for personal use.</span>
+<span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> · <a href="contact.html">Contact</a></span></div>
+<div class="wrap meta" style="margin-top:10px">IAPAM Studio uses YouTube API Services. IAPAM Studio is an independent project and is not affiliated with, endorsed by or sponsored by YouTube or Google.</div></footer>
+</body></html>
