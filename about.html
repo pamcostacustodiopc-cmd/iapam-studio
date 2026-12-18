@@ -11,7 +11,7 @@ It is not hosted online, has no user accounts and is currently used only by its 
 for possible new channels in other countries and languages. The research module, <strong>IAPAM Nexus</strong>, looks at public YouTube data
 for subjects and markets the owner selects, and presents it as evidence: what was searched, what came back, and when.</p>
 <h2>How it works</h2><ol>
-<li>The owner selects subjects, markets (country + language), period and video-duration profile.</li>
+<li>The owner selects up to 6 subjects and up to 23 markets (country + language search parameters, which do not show where an audience is located), period and video-duration profile.</li>
 <li>Nexus prepares the search queries (optionally with suggestions from Claude based only on the owner's own text) and shows the estimated quota cost.</li>
 <li>Only after the owner confirms, it calls the YouTube Data API v3 (<code>search.list</code>, <code>videos.list</code>, <code>channels.list</code>) with the owner's API key.</li>
 <li>Results are stored in a local SQLite database, reused for up to 24 hours to save quota, and deleted or refreshed within 30 days.</li>
